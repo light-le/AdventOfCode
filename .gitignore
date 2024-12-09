@@ -3,4 +3,5 @@ __pycache__
 .vscode
 configs.py
 .env
+.venv
 input
