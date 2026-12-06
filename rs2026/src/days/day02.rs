@@ -44,7 +44,6 @@ pub fn part2(input: &str) -> String {
         ('o', 1), ('y', 2), ('g', 3),
         ('b', 4), ('v', 5),('r', 6)
     ]);
-    // println!("{:?}", input);
         
     let mut waypoints: Vec<(char, u8)> = input.trim().chars().into_iter().map(|p| (p, weights.get(&p).unwrap().clone())).collect();
     waypoints.sort_by(|a, b| b.1.cmp(&a.1));
